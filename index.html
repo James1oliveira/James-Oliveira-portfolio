@@ -68,7 +68,7 @@
     <div class="container">
       <div class="stats-grid">
         <div class="reveal">
-          <span class="stat-number">5</span>
+          <span class="stat-number">6</span>
           <span class="stat-label">Live Projects Deployed</span>
         </div>
         <div class="reveal reveal-delay-1">
@@ -290,8 +290,55 @@
           </div>
         </div>
 
-        <div class="project-card featured reveal reveal-delay-1" data-href="https://fleetfrontend-9fus.onrender.com">
+        <div class="project-card featured full reveal reveal-delay-1" data-href="https://complyza.onrender.com">
           <span class="project-num">02</span>
+          <div class="project-arrow">↗</div>
+          <div class="project-split">
+            <div>
+              <h3>Comply ZA — AI Assistant for South African Regulations</h3>
+              <p>Ask a question about South African regulations such as POPIA and get an answer that cites the section and quotes it word for word. Every quote is checked against the source text in plain code before it is shown: citations that don&#39;t match are removed, and if none match the answer is withheld. Search combines pgvector, PostgreSQL full-text and exact section lookup. ID numbers, phone numbers and emails are stripped out before a question reaches the AI model.</p>
+              <div class="project-tags">
+                <span class="project-tag">Java 21</span>
+                <span class="project-tag">Spring Boot</span>
+                <span class="project-tag">Spring AI</span>
+                <span class="project-tag">Spring Security</span>
+                <span class="project-tag">PostgreSQL</span>
+                <span class="project-tag">pgvector</span>
+                <span class="project-tag">Docker</span>
+                <span class="project-tag">GitHub Actions</span>
+              </div>
+              <div class="project-links" style="position:relative;z-index:5;">
+                <a href="https://complyza.onrender.com" target="_blank" rel="noopener noreferrer" class="project-link">↗ Live Demo</a>
+                <span class="project-link-divider">·</span>
+                <a href="https://github.com/James1oliveira/ComplyZA" target="_blank" rel="noopener noreferrer" class="project-link">GitHub</a>
+              </div>
+              <div class="demo-login">
+                <span class="demo-login-label">Demo login</span>
+                <div class="demo-login-row"><span class="demo-login-key">User</span><code>analyst</code><button type="button" class="demo-copy" aria-label="Copy username">Copy</button></div>
+                <div class="demo-login-row"><span class="demo-login-key">Pass</span><code>12345$</code><button type="button" class="demo-copy" aria-label="Copy password">Copy</button></div>
+              </div>
+              <span class="project-hint">Still loading? Give it a minute or two — free hosting wakes up on first visit</span>
+            </div>
+            <div class="arch" aria-label="How a question is answered">
+              <div class="arch-node arch-edge">Question<small>personal info removed</small></div>
+              <div class="arch-line"></div>
+              <div class="arch-services">
+                <div class="arch-node">Meaning<small>pgvector</small></div>
+                <div class="arch-node">Keywords<small>full-text</small></div>
+                <div class="arch-node">Section<small>exact match</small></div>
+              </div>
+              <div class="arch-line"></div>
+              <div class="arch-node">AI model<small>Spring AI · top sections only</small></div>
+              <div class="arch-line"></div>
+              <div class="arch-node arch-gateway">Citation check<small>quote must match the Act</small></div>
+              <div class="arch-line"></div>
+              <div class="arch-node arch-edge">Verified answer</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card featured reveal reveal-delay-1" data-href="https://fleetfrontend-9fus.onrender.com">
+          <span class="project-num">03</span>
           <div class="project-arrow">↗</div>
           <h3>Fleet Manager — Full-Stack Fleet System</h3>
           <p>Full-stack fleet management system for tracking vehicles, drivers, orders, maintenance and costs. Separate Admin, Dispatcher and Driver accounts with JWT login, a Node/Express REST API on MongoDB, and live updates over Socket.io.</p>
@@ -334,7 +381,7 @@
         </div>
 
         <div class="project-card reveal reveal-delay-1" data-href="https://real-estate-hsno.onrender.com">
-          <span class="project-num">03</span>
+          <span class="project-num">04</span>
           <div class="project-arrow">↗</div>
           <h3>Sahand Estate — Real Estate Platform</h3>
           <p>Full-stack real estate marketplace built with Next.js where users can browse, search and filter properties for sale or rent. Signed-in users can create, edit and delete their own listings with up to six photos, stored on Cloudinary.</p>
@@ -361,7 +408,7 @@
         </div>
 
         <div class="project-card reveal reveal-delay-1" data-href="https://expense-tracker-qkkk.onrender.com">
-          <span class="project-num">04</span>
+          <span class="project-num">05</span>
           <div class="project-arrow">↗</div>
           <h3>Expense Tracker — Finance App</h3>
           <p>React app for keeping track of monthly spending in Rands. Set your salary, then add, edit and delete categorised expenses and watch your remaining balance update instantly.</p>
@@ -381,7 +428,7 @@
         </div>
 
         <div class="project-card reveal reveal-delay-2" data-href="https://contacthub-vqsi.onrender.com">
-          <span class="project-num">05</span>
+          <span class="project-num">06</span>
           <div class="project-arrow">↗</div>
           <h3>ContactHub — Contact Management</h3>
           <p>Django contact manager with HTMX for a fast, no-reload experience. Add, search and delete contacts instantly, attach profile photos and documents through Cloudinary, and keep each user&#39;s contacts private behind a login.</p>
@@ -407,7 +454,7 @@
         </div>
 
         <div class="project-card reveal reveal-delay-2" data-href="https://service-manager-project.onrender.com">
-          <span class="project-num">06</span>
+          <span class="project-num">07</span>
           <div class="project-arrow">↗</div>
           <h3>Service Manager — Job Tracking System</h3>
           <p>Django app where customers log vehicle service requests with photos. Includes user registration and login, full create, view, edit and delete for services, Cloudinary image uploads and a permanent PostgreSQL database.</p>
@@ -564,6 +611,7 @@
     // Wake up the free Render apps as soon as someone opens the portfolio,
     // so they are already running by the time a visitor clicks a project.
     [
+      'https://complyza.onrender.com',
       'https://real-estate-hsno.onrender.com',
       'https://fleetfrontend-9fus.onrender.com',
       'https://fleetbackend-kudi.onrender.com',
